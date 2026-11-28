@@ -10,8 +10,8 @@ export const printerPage = {
     es: 'Descripciones de producto: impresoras, impresoras 3D y destructoras',
   },
   summary: {
-    en: 'Product page descriptions I designed and coded by hand in HTML, CSS and JavaScript for three categories. The key information comes first, and JavaScript popups built with forEach add more specifications without overloading the page.',
-    es: 'Descripciones de ficha de producto que diseñé y programé a mano en HTML, CSS y JavaScript para tres categorías. La información clave va primero, y unos popups en JavaScript construidos con forEach aportan más especificaciones sin sobrecargar la página.',
+    en: 'Product page descriptions I designed and coded by hand in HTML, CSS and JavaScript for three categories, within the character limit of the description field. The key information comes first, and JavaScript popups add more specifications without overloading the page.',
+    es: 'Descripciones de ficha de producto que diseñé y programé a mano en HTML, CSS y JavaScript para tres categorías, dentro del límite de caracteres del campo de descripción. La información clave va primero, y unos popups en JavaScript aportan más especificaciones sin sobrecargar la página.',
   },
   cover: { src: '/images/desc-3d-printer.webp', width: 944, height: 801 },
   live: [
@@ -29,8 +29,8 @@ export const printerPage = {
     },
   ],
   tools: {
-    en: 'HTML, CSS, JavaScript (popups generated with forEach) and Excel.',
-    es: 'HTML, CSS, JavaScript (popups generados con forEach) y Excel.',
+    en: 'HTML, CSS, JavaScript (popups handled with forEach) and Excel.',
+    es: 'HTML, CSS, JavaScript (popups gestionados con forEach) y Excel.',
   },
   body: [
     p(
@@ -41,6 +41,7 @@ export const printerPage = {
       { en: 'Three categories with their own description design: printers, 3D printers and paper shredders.', es: 'Tres categorías con su propio diseño de descripción: impresoras, impresoras 3D y destructoras.' },
       { en: 'More than 500 printer pages updated.', es: 'Más de 500 fichas de impresoras actualizadas.' },
       { en: 'JavaScript popups that add extra specifications on demand.', es: 'Popups en JavaScript que añaden especificaciones extra cuando se piden.' },
+      { en: 'Designs adapted to the character limit of the description field, using as little code as possible.', es: 'Diseños adaptados al límite de caracteres del campo de descripción, usando el menor código posible.' },
       { en: 'An Excel template that writes a different description for each printer from its specifications.', es: 'Una plantilla de Excel que redacta una descripción distinta para cada impresora a partir de sus especificaciones.' },
     ]),
     plus(
@@ -68,12 +69,16 @@ export const printerPage = {
           ],
         },
         {
-          title: { en: 'JavaScript popups with forEach', es: 'Popups en JavaScript con forEach' },
-          summary: { en: 'Extra specifications one click away, without overloading the page.', es: 'Especificaciones extra a un clic, sin sobrecargar la página.' },
+          title: { en: 'JavaScript popups and the character limit', es: 'Popups en JavaScript y el límite de caracteres' },
+          summary: { en: 'One line of code makes every popup on the page work, within the description’s character limit.', es: 'Una línea de código hace funcionar todos los popups de la página, dentro del límite de caracteres de la descripción.' },
           blocks: [
             p(
-              'The secondary specifications live in a popup that opens from “Other specifications”. The popup is built with JavaScript: the specifications are stored as a list and a forEach loop turns each one into a row. The code is the same for every product; only the data changes, so adding or editing specifications is quick and the main description stays short.',
-              'Las especificaciones secundarias están en un popup que se abre desde “Otras especificaciones”. El popup se construye con JavaScript: las especificaciones se guardan en una lista y un bucle forEach convierte cada una en una fila. El código es el mismo para todos los productos; solo cambian los datos, así que añadir o editar especificaciones es rápido y la descripción principal se mantiene corta.'
+              'The secondary specifications live in popups, such as “Other specifications”, so the main description stays short. Some pages have two or three popups. Instead of writing the same code for each one, a forEach loop goes through all the popups on the page, so a single line of code makes them all work. It is a simple use of JavaScript, but it prevents problems as soon as a page has more than one popup.',
+              'Las especificaciones secundarias están en popups, como “Otras especificaciones”, para que la descripción principal se mantenga corta. Algunas páginas tienen dos o tres popups. En lugar de escribir el mismo código para cada uno, un bucle forEach recorre todos los popups de la página, de forma que con una sola línea de código funcionan todos. Es un uso sencillo de JavaScript, pero previene problemas en cuanto una página tiene más de un popup.'
+            ),
+            p(
+              'There was also a technical limit: the description field has a maximum number of characters, and the HTML, CSS and JavaScript all count towards it. The designs had to adapt to that limit, using as little code as possible.',
+              'Además había un límite técnico: el campo de la descripción tiene un número máximo de caracteres, y el HTML, el CSS y el JavaScript cuentan para ese límite. Los diseños tuvieron que adaptarse a él usando el menor código posible.'
             ),
             img('printer-popup', { en: 'Popup with other specifications: paper tray, formats, compatibility and dimensions', es: 'Popup con otras especificaciones: bandeja, formatos, compatibilidad y dimensiones' }, { en: 'The “Other specifications” popup on a printer.', es: 'El popup de “Otras especificaciones” en una impresora.' }),
           ],
