@@ -1,57 +1,82 @@
 import { p, list, img, plus } from './helpers.js';
 
 export const printerPage = {
-  slug: 'printer-page-design',
+  slug: 'product-descriptions',
   kind: 'page',
   areas: ['ecommerce', 'web'],
   org: '123tinta.es',
-  title: { en: 'Redesigning the printer product page', es: 'Rediseño de la ficha de impresoras' },
+  title: {
+    en: 'Product descriptions: printers, 3D printers and shredders',
+    es: 'Descripciones de producto: impresoras, impresoras 3D y destructoras',
+  },
   summary: {
-    en: 'A new specifications layout for printers, coded by hand in HTML, CSS and JavaScript, and rolled out to 500+ products with an Excel template that creates variations of the description from each printer’s specifications, so the changes were much faster and no description was repeated.',
-    es: 'Un nuevo diseño de especificaciones para impresoras, programado a mano en HTML, CSS y JavaScript, y aplicado a más de 500 productos con una plantilla de Excel que crea variaciones de la descripción a partir de las especificaciones de cada impresora, de forma que los cambios fueron mucho más rápidos sin repetir ni una descripción.',
+    en: 'Product page descriptions I designed and coded by hand in HTML, CSS and JavaScript for three categories. The key information comes first, and JavaScript popups built with forEach add more specifications without overloading the page.',
+    es: 'Descripciones de ficha de producto que diseñé y programé a mano en HTML, CSS y JavaScript para tres categorías. La información clave va primero, y unos popups en JavaScript construidos con forEach aportan más especificaciones sin sobrecargar la página.',
   },
-  cover: { src: '/images/printer-after.webp', width: 508, height: 510 },
-  live: {
-    href: 'https://www.cartucho.es/articulos-de-oficina/impresora/impresora-tinta-a4-wifi/canon-pixma-ts705a-impresora-de-tinta.htm',
-    label: { en: 'See it live', es: 'Verlo en vivo' },
+  cover: { src: '/images/desc-3d-printer.webp', width: 944, height: 801 },
+  live: [
+    {
+      href: 'https://www.cartucho.es/articulos-de-oficina/impresora/impresora-tinta-a4-wifi/canon-pixma-ts705a-impresora-de-tinta.htm',
+      label: { en: 'Printer', es: 'Impresora' },
+    },
+    {
+      href: 'https://www.cartucho.es/material-de-oficina/impresion-3d/impresoras-3d/creality-3d-k2-impresora-3d.htm',
+      label: { en: '3D printer', es: 'Impresora 3D' },
+    },
+    {
+      href: 'https://www.cartucho.es/articulos-de-oficina/destructoras-de-papel/destructoras-automatica/fellowes-automax-80m-destructora-de-papel-en-particulas.htm',
+      label: { en: 'Paper shredder', es: 'Destructora' },
+    },
+  ],
+  tools: {
+    en: 'HTML, CSS, JavaScript (popups generated with forEach) and Excel.',
+    es: 'HTML, CSS, JavaScript (popups generados con forEach) y Excel.',
   },
-  tools: { en: 'HTML, CSS, JavaScript and Excel.', es: 'HTML, CSS, JavaScript y Excel.' },
   body: [
     p(
-      'I implemented a new specifications section for the printer pages. The goal was to keep the retro style of the website while adding more information, better organised, with cross-sell links to cables and a popup with extra specifications.',
-      'Implementé una nueva sección de especificaciones para las fichas de impresoras. El objetivo era mantener el estilo retro de la web añadiendo más información, mejor organizada, con enlaces de venta cruzada a cables y un popup con especificaciones extra.'
-    ),
-    plus(
-      'This was my first contact with code, before AI tools: everything was learnt the old way, searching, reading and testing.',
-      'Fue mi primer contacto con el código, antes de la IA: todo fue búsqueda y aprendizaje a la antigua, buscando, leyendo y probando.'
+      'I designed and coded the product descriptions for several categories of the website. The idea is the same in all of them: keep the website’s style, put the key information first (who the product is for, a short summary and the main specifications) and move everything else into popups, so the page gives more information without getting overloaded.',
+      'Diseñé y programé las descripciones de producto de varias categorías de la web. La idea es la misma en todas: mantener el estilo de la web, poner primero la información clave (para quién es el producto, un resumen corto y las especificaciones principales) y llevar el resto a popups, de forma que la página da más información sin sobrecargarse.'
     ),
     list([
+      { en: 'Three categories with their own description design: printers, 3D printers and paper shredders.', es: 'Tres categorías con su propio diseño de descripción: impresoras, impresoras 3D y destructoras.' },
       { en: 'More than 500 printer pages updated.', es: 'Más de 500 fichas de impresoras actualizadas.' },
+      { en: 'JavaScript popups that add extra specifications on demand.', es: 'Popups en JavaScript que añaden especificaciones extra cuando se piden.' },
       { en: 'An Excel template that writes a different description for each printer from its specifications.', es: 'Una plantilla de Excel que redacta una descripción distinta para cada impresora a partir de sus especificaciones.' },
     ]),
+    plus(
+      'The printer description was my first contact with code, before AI tools: everything was learnt the old way, searching, reading and testing.',
+      'La descripción de impresoras fue mi primer contacto con el código, antes de la IA: todo fue búsqueda y aprendizaje a la antigua, buscando, leyendo y probando.'
+    ),
     {
       type: 'steps',
       items: [
         {
-          title: { en: 'The previous design', es: 'El diseño anterior' },
-          summary: { en: 'A dense block of text with a plain list of features.', es: 'Un bloque de texto denso con una lista simple de características.' },
-          blocks: [img('printer-before', { en: 'Previous printer page design with dense text', es: 'Diseño anterior de la ficha con texto denso' }, { en: 'Before: everything in one long block.', es: 'Antes: todo en un bloque largo.' }, { narrow: true })],
-        },
-        {
-          title: { en: 'The new design', es: 'El nuevo diseño' },
+          title: { en: 'Printers: from a block of text to a clear layout', es: 'Impresoras: de un bloque de texto a un diseño claro' },
           summary: { en: 'Usage badges, a short summary, key specs with icons and a cable cross-sell.', es: 'Etiquetas de uso, un resumen corto, especificaciones clave con iconos y venta cruzada de cables.' },
           blocks: [
             p(
-              'The new layout puts the essentials first: who the printer is for (home, small office…), a two-line summary, the key specs with icons and a “Buy cable” button, because the USB cable is not included.',
-              'El nuevo diseño pone primero lo esencial: para quién es la impresora (hogar, oficina pequeña…), un resumen de dos líneas, las especificaciones clave con iconos y un botón de “Comprar cable”, porque el cable USB no viene incluido.'
+              'The previous description was a dense block of text with a plain list of features. The new one keeps the retro style of the website but puts the essentials first: who the printer is for (home, small office…), a two-line summary, the key specs with icons and a “Buy cable” button, because the USB cable is not included.',
+              'La descripción anterior era un bloque de texto denso con una lista simple de características. La nueva mantiene el estilo retro de la web pero pone primero lo esencial: para quién es la impresora (hogar, oficina pequeña…), un resumen de dos líneas, las especificaciones clave con iconos y un botón de “Comprar cable”, porque el cable USB no viene incluido.'
             ),
-            img('printer-after', { en: 'New printer page design for the Canon Pixma TS705a', es: 'Nuevo diseño de ficha para la Canon Pixma TS705a' }, { en: 'After: scannable, with cross-sell built in.', es: 'Después: fácil de escanear y con venta cruzada integrada.' }, { narrow: true }),
+            {
+              type: 'gallery',
+              items: [
+                img('printer-before', { en: 'Previous printer description with dense text', es: 'Descripción anterior de impresora con texto denso' }, { en: 'Before.', es: 'Antes.' }),
+                img('printer-after', { en: 'New printer description for the Canon Pixma TS705a', es: 'Nueva descripción de impresora para la Canon Pixma TS705a' }, { en: 'After.', es: 'Después.' }),
+              ],
+            },
           ],
         },
         {
-          title: { en: 'The specifications popup', es: 'El popup de especificaciones' },
-          summary: { en: '“Other specifications” opens a popup, so the page stays short.', es: '“Otras especificaciones” abre un popup, para que la ficha siga siendo corta.' },
-          blocks: [img('printer-popup', { en: 'Popup with other specifications: paper tray, formats, compatibility and dimensions', es: 'Popup con otras especificaciones: bandeja, formatos, compatibilidad y dimensiones' }, { en: 'Secondary specs, one click away.', es: 'Especificaciones secundarias, a un clic.' })],
+          title: { en: 'JavaScript popups with forEach', es: 'Popups en JavaScript con forEach' },
+          summary: { en: 'Extra specifications one click away, without overloading the page.', es: 'Especificaciones extra a un clic, sin sobrecargar la página.' },
+          blocks: [
+            p(
+              'The secondary specifications live in a popup that opens from “Other specifications”. The popup is built with JavaScript: the specifications are stored as a list and a forEach loop turns each one into a row. The code is the same for every product; only the data changes, so adding or editing specifications is quick and the main description stays short.',
+              'Las especificaciones secundarias están en un popup que se abre desde “Otras especificaciones”. El popup se construye con JavaScript: las especificaciones se guardan en una lista y un bucle forEach convierte cada una en una fila. El código es el mismo para todos los productos; solo cambian los datos, así que añadir o editar especificaciones es rápido y la descripción principal se mantiene corta.'
+            ),
+            img('printer-popup', { en: 'Popup with other specifications: paper tray, formats, compatibility and dimensions', es: 'Popup con otras especificaciones: bandeja, formatos, compatibilidad y dimensiones' }, { en: 'The “Other specifications” popup on a printer.', es: 'El popup de “Otras especificaciones” en una impresora.' }),
+          ],
         },
         {
           title: { en: 'Rolling it out to 500+ printers', es: 'Aplicarlo a más de 500 impresoras' },
@@ -61,6 +86,32 @@ export const printerPage = {
               'Later, the design was added to all printers (more than 500 references). To make that possible, I created an Excel template that does not generate code in bulk, but creates variations of the description based on each printer’s specifications. That way we could make the changes much faster without repeating a single description.',
               'Posteriormente se incluyó en todas las impresoras (más de 500 referencias). Para hacerlo posible, creé una plantilla en Excel que no genera código en masa, sino que crea variaciones de la descripción en base a las especificaciones de cada impresora. Así pudimos hacer los cambios mucho más rápido sin repetir ni una descripción.'
             ),
+          ],
+        },
+        {
+          title: { en: '3D printers', es: 'Impresoras 3D' },
+          summary: { en: 'Level and type badges, a specs grid, compatible materials and a filament cross-sell.', es: 'Etiquetas de nivel y tipo, una cuadrícula de especificaciones, materiales compatibles y venta cruzada de filamentos.' },
+          blocks: [
+            list([
+              { en: 'Badges with the user level and the type of printer (for example, advanced level and closed chamber).', es: 'Etiquetas con el nivel de usuario y el tipo de impresora (por ejemplo, nivel avanzado y cámara cerrada).' },
+              { en: 'A short summary and a grid with the six specifications that matter most: volume, maximum speed, nozzle temperature, acceleration, levelling and camera.', es: 'Un resumen corto y una cuadrícula con las seis especificaciones que más importan: volumen, velocidad máxima, temperatura de boquilla, aceleración, nivelación y cámara.' },
+              { en: '“See all specifications” opens the full list in a popup.', es: '“Ver todas las especificaciones” abre la lista completa en un popup.' },
+              { en: 'The compatible materials, with a help icon, and a “Choose your filaments” button that links the printer with the filament category.', es: 'Los materiales compatibles, con un icono de ayuda, y un botón de “Elige tus filamentos” que une la impresora con la categoría de filamentos.' },
+            ]),
+            img('desc-3d-printer', { en: 'Product description of the Creality K2 3D printer', es: 'Descripción de producto de la impresora 3D Creality K2' }, { en: 'Creality K2: the 3D printer description.', es: 'Creality K2: la descripción de impresora 3D.' }),
+          ],
+        },
+        {
+          title: { en: 'Paper shredders', es: 'Destructoras de papel' },
+          summary: { en: 'Usage and security badges, key features and an accessories cross-sell.', es: 'Etiquetas de uso y seguridad, características principales y venta cruzada de accesorios.' },
+          blocks: [
+            list([
+              { en: 'Badges with the type of use (home, office…) and the security level, with an info icon next to it.', es: 'Etiquetas con el tipo de uso (hogar, oficina…) y el nivel de seguridad, con un icono de información al lado.' },
+              { en: 'A short summary and the key features: cut type, particle size, shredding capacity, bin, running time and materials.', es: 'Un resumen corto y las características principales: tipo de corte, tamaño de partícula, capacidad de destrucción, papelera, tiempo de funcionamiento y materiales.' },
+              { en: '“Other specifications” opens the rest in a popup.', es: '“Otras especificaciones” abre el resto en un popup.' },
+              { en: 'A “Buy accessories” button to complete the shredder pack.', es: 'Un botón de “Comprar accesorios” para completar el pack de destructora.' },
+            ]),
+            img('desc-shredder', { en: 'Product description of the Fellowes AutoMax 80M paper shredder', es: 'Descripción de producto de la destructora Fellowes AutoMax 80M' }, { en: 'Fellowes AutoMax 80M: the shredder description.', es: 'Fellowes AutoMax 80M: la descripción de destructora.' }),
           ],
         },
       ],
@@ -78,7 +129,7 @@ export const tuhogartech = {
     en: 'My own Amazon affiliate project: a Next.js website with a Supabase database, 400+ SEO-optimised pages, a private admin area and a keyword strategy built on search intent.',
     es: 'Mi propio proyecto de afiliados de Amazon: una web en Next.js con base de datos Supabase, más de 400 páginas optimizadas para SEO, un área de administración privada y una estrategia de keywords basada en intención de búsqueda.',
   },
-  cover: { src: '/images/tuhogartech-og.webp', width: 1200, height: 630 },
+  cover: { src: '/images/tuhogartech-home.webp', width: 1600, height: 762, position: '8% 30%' },
   live: { href: 'https://tuhogartech.com/', label: { en: 'Visit tuhogartech.com', es: 'Visitar tuhogartech.com' } },
   tools: {
     en: 'Next.js, React, JavaScript, HTML, CSS, Supabase, VS Code, Google Analytics, Google Search Console, Keyword Planner, Semrush, Screaming Frog, Lighthouse and Claude.',

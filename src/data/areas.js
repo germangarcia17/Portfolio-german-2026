@@ -17,7 +17,7 @@ export const areas = [
         },
       },
     ],
-    projects: ['3d-printers', 'ecommerce-sales-analysis', 'ecommerce-seo', 'supplyforge', 'printer-page-design', 'catalogue-crm', 'buyer-experience', 'promotions'],
+    projects: ['3d-printers', 'ecommerce-sales-analysis', 'ecommerce-seo', 'supplyforge', 'product-descriptions', 'catalogue-crm', 'buyer-experience', 'promotions'],
   },
   {
     id: 'category',
@@ -98,7 +98,7 @@ export const areas = [
         },
       },
     ],
-    projects: ['watchout-tours', 'tuhogartech', 'printer-page-design', 'wordpress-replica'],
+    projects: ['watchout-tours', 'tuhogartech', 'product-descriptions', 'wordpress-replica'],
   },
 ];
 

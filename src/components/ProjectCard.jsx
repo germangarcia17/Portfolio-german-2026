@@ -25,10 +25,10 @@ function Cover({ project }) {
   if (!project.cover) {
     return <span className="pcard__media pcard__media--empty" aria-hidden="true" />;
   }
-  const { src, width, height, contain } = project.cover;
+  const { src, width, height, contain, position } = project.cover;
   return (
     <span className={`pcard__media ${contain ? 'pcard__media--contain' : ''}`}>
-      <img src={src} width={width} height={height} alt="" loading="lazy" decoding="async" />
+      <img src={src} width={width} height={height} alt="" loading="lazy" decoding="async" style={position ? { objectPosition: position } : undefined} />
     </span>
   );
 }

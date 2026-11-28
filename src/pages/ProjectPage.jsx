@@ -41,9 +41,11 @@ export default function ProjectPage() {
           )}
           {project.live && (
             <p className="project__live">
-              <a className="btn btn--primary" href={project.live.href} target="_blank" rel="noopener noreferrer">
-                {t(project.live.label)} <Icon name="external" size={18} />
-              </a>
+              {[].concat(project.live).map((live) => (
+                <a key={live.href} className="btn btn--primary" href={live.href} target="_blank" rel="noopener noreferrer">
+                  {t(live.label)} <Icon name="external" size={18} />
+                </a>
+              ))}
             </p>
           )}
         </div>

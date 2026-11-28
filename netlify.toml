@@ -5,6 +5,12 @@
 [build.environment]
   NODE_VERSION = "20"
 
+# The printer page case study became the product descriptions case study.
+[[redirects]]
+  from = "/projects/printer-page-design"
+  to = "/projects/product-descriptions"
+  status = 301
+
 # Single Page App: every route is served by index.html
 [[redirects]]
   from = "/*"
